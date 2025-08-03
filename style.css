@@ -1,0 +1,47 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+AU+QLD:wght@100..400&display=swap');
+
+body{margin: 0; font-family: spotify-circular, Helvetica, Arial, sans-serif; font-size: 16px; font-weight: bold; color: white;}
+a{color: white; text-decoration: none;}
+a:hover{color: #1ed760;}
+
+
+.nav{background-color: black; height: 80px;}
+.navinner{max-width: 1480px; height: 80px; margin: 0 auto; display: flex; justify-content: space-around; align-items: center;}
+.logoimg{width: 132px;}
+.logoimg img{width: 100%;}
+.menu{display: flex;}
+.menu div{padding: 28px 17px; }
+
+.main{height: 969px; background-color: rgb(41, 65, 171); background-image:url(https://www-growth.scdn.co/static/home/bursts.svg); background-size: 170%; background-position: 46% 4%; display: flex; justify-content: center; align-items: center;}
+.headline{font-size: 156px; font-weight: 900; color: #1ed760; position: relative; left: 225px; padding-bottom: 40px;}
+.firstheadline{position: relative; left: -2em;}
+.secondheadline{color: #1ed760; text-align: center; font-size: 18px; padding-bottom: 40px;}
+.footer{background-color: black; height: 530px; }
+
+.button-area{
+    text-align: center;
+}
+.button-style{padding: 14px 32px; color:#2941ab; font-weight: 700; background-color: #1ed760; border-radius: 500px; font-size: inherit; border: none;}
+.button-style:hover{transform: scale(1.1);}
+.footer{background-color: black;}
+.footerinner{max-width: 1170px;  margin: 0 auto; padding-top: 80px; padding-bottom: 50px;}
+.firstfooter{display: flex; height: 346px;}
+.firstfooterinner{display: flex; flex: 6; justify-content: space-between;}
+.company{padding-left: 15px; padding-right: 15px;}
+.subtitle{margin: 20px 0; font-size: 16px; color: #919496; font-weight: 900;}
+.minititle{padding-bottom: 15px; padding-top: 3px; font-size: 16px; font-weight: 400;}
+.icon {
+    font-size: 24px;
+}
+.icons{display: flex; flex: 4; justify-content: end;}
+.iconbox{width: 54px;
+    height: 54px;
+    background-color: #222322;
+    border-radius: 50%;
+    margin-right: 15px;
+    display: flex; justify-content: center; align-items: center;
+}
+.usa{color: #919496; display: flex; justify-content: flex-end;}
+.lastline{margin-top: 12px; display: flex; justify-content: space-between;}
+.lastleft span{margin-right: 24px; color: #919496; font-weight: 400;}
